@@ -22,5 +22,6 @@
  * @copyright   Catalyst IT
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 // Compatibility so that Moodle pre-4.5 can still load the filter.
 class_alias(\filter_forumembed\text_filter::class, \filter_forumembed::class);
